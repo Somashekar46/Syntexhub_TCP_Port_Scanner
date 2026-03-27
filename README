@@ -1,0 +1,15 @@
+# TCP Port Scanner
+
+A multi‑threaded port scanner built for the Syntexhub Cybersecurity Internship.
+
+## Features
+- Scan a single host (IP or domain)
+- Specify a single port or a range (e.g., 20-100)
+- Adjustable number of threads and connection timeout
+- Results printed to console and saved to a log file
+
+## Requirements
+- Python 3.x
+
+## Usage
+python port_scanner.py <host> <ports> [-t threads] [-to timeout]

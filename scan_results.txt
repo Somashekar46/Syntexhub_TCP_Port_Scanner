@@ -1,0 +1,4 @@
+Scan report for 127.0.0.1 (127.0.0.1)
+Date: 2026-03-27 12:22:31.784715
+Ports scanned: 1-100
+Open ports: []
